@@ -1,0 +1,6 @@
+{
+   "int":10,
+   "bool":true,
+   "string":"Hello World!",
+   "double":1.1
+}
