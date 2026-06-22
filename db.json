@@ -1,6 +1,8 @@
 {
-   "int":10,
-   "bool":true,
-   "string":"Hello World!",
-   "double":1.1
-}
+   "flags": {
+      "int":10,
+      "bool":true,
+      "string":"Hello World!",
+      "double":1.1
+      }
+} 
